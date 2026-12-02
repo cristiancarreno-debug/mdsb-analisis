@@ -1,5 +1,71 @@
 [
   {
+    "key": "GD941-2743",
+    "summary": "(OK) deja imprimir polizas en estado provisorio",
+    "assignee": "Sin asignar",
+    "created": "01/12/2026",
+    "created_raw": "2026-12-01T15:56:28.993-0500",
+    "status": "Backlog",
+    "issuetype": "Error Productivo",
+    "tipo": "Incidente",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "Sin épica",
+    "rice": {
+      "risk": "gestión pólizas",
+      "reach": 50,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 2,
+      "score": 40.0,
+      "priority": "Crítica"
+    }
+  },
+  {
+    "key": "GD941-2742",
+    "summary": "(ok) Control tecnico reaseguro",
+    "assignee": "Sin asignar",
+    "created": "01/12/2026",
+    "created_raw": "2026-12-01T15:51:33.894-0500",
+    "status": "Backlog",
+    "issuetype": "Error Productivo",
+    "tipo": "Incidente",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "reaseguro",
+      "reach": 30,
+      "impact": 3,
+      "confidence": 0.8,
+      "effort": 3,
+      "score": 24.0,
+      "priority": "Alta"
+    }
+  },
+  {
+    "key": "GD941-2734",
+    "summary": "Automatización QC Diciembre",
+    "assignee": "Omar Fernando Otavo García",
+    "created": "01/12/2026",
+    "created_raw": "2026-12-01T11:48:31.076-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1423 - Automatización de pruebas",
+    "rice": {
+      "risk": "automatización",
+      "reach": 15,
+      "impact": 0.5,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 1.9,
+      "priority": "Baja"
+    }
+  },
+  {
     "key": "GD941-2729",
     "summary": "Portal Cum - Modificaciones MOSTRAR SOLO LAS RC ATADAS A CUMPLIMIENTO COLOCANDO",
     "assignee": "Sheila Paola Uhia Kanmerer",
@@ -178,10 +244,10 @@
   {
     "key": "GD941-2709",
     "summary": "Revisión servicio emitir bloqueo-waf-emitir",
-    "assignee": "Ricardo Arturo Salamanca Mora",
+    "assignee": "Omar Fernando Otavo García",
     "created": "27/11/2026",
     "created_raw": "2026-11-27T09:19:31.969-0500",
-    "status": "En Progreso",
+    "status": "En Pruebas QC",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -191,9 +257,9 @@
       "risk": "mejora funcional",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.7,
+      "confidence": 0.5,
       "effort": 2,
-      "score": 8.8,
+      "score": 6.2,
       "priority": "Baja"
     }
   },
@@ -423,7 +489,7 @@
     "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
     "created": "20/11/2026",
     "created_raw": "2026-11-20T11:47:08.407-0500",
-    "status": "Backlog",
+    "status": "En Progreso",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -433,9 +499,9 @@
       "risk": "canal digital",
       "reach": 40,
       "impact": 1,
-      "confidence": 0.5,
+      "confidence": 0.7,
       "effort": 1.5,
-      "score": 13.3,
+      "score": 18.7,
       "priority": "Media"
     }
   },
@@ -511,7 +577,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "12/11/2026",
     "created_raw": "2026-11-12T15:32:41.360-0500",
-    "status": "En Pruebas UAT",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -521,9 +587,9 @@
       "risk": "contratos",
       "reach": 35,
       "impact": 2,
-      "confidence": 1.0,
-      "effort": 2.5,
-      "score": 28.0,
+      "confidence": 0.9,
+      "effort": 1.75,
+      "score": 36.0,
       "priority": "Alta"
     }
   },
@@ -555,7 +621,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "09/11/2026",
     "created_raw": "2026-11-09T18:28:02.064-0500",
-    "status": "Por Hacer",
+    "status": "En Progreso",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -565,9 +631,9 @@
       "risk": "mejora funcional",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.5,
+      "confidence": 0.7,
       "effort": 2,
-      "score": 6.2,
+      "score": 8.8,
       "priority": "Baja"
     }
   },
@@ -638,28 +704,6 @@
     }
   },
   {
-    "key": "GD941-2499",
-    "summary": "Automatización QC Noviembre",
-    "assignee": "Omar Fernando Otavo García",
-    "created": "03/11/2026",
-    "created_raw": "2026-11-03T10:59:52.614-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1423 - Automatización de pruebas",
-    "rice": {
-      "risk": "automatización",
-      "reach": 15,
-      "impact": 0.5,
-      "confidence": 0.6,
-      "effort": 1.4,
-      "score": 3.2,
-      "priority": "Baja"
-    }
-  },
-  {
     "key": "GD941-2401",
     "summary": "(ok) Portal Cum - Creación del asegurado de forma automatica ",
     "assignee": "JUAN DAVID YARA CIFUENTES",
@@ -687,7 +731,7 @@
     "assignee": "Ricardo Arturo Salamanca Mora",
     "created": "27/10/2026",
     "created_raw": "2026-10-27T09:17:19.258-0500",
-    "status": "En Pruebas UAT",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -697,10 +741,10 @@
       "risk": "mejora funcional",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.7,
-      "effort": 2,
-      "score": 8.8,
-      "priority": "Baja"
+      "confidence": 0.6,
+      "effort": 1.4,
+      "score": 10.7,
+      "priority": "Media"
     }
   },
   {
@@ -951,7 +995,7 @@
     "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
     "created": "04/06/2026",
     "created_raw": "2026-06-04T09:33:21.759-0500",
-    "status": "En Progreso",
+    "status": "En Pruebas QC",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -961,9 +1005,9 @@
       "risk": "controles",
       "reach": 25,
       "impact": 1,
-      "confidence": 1.0,
+      "confidence": 0.8,
       "effort": 1.5,
-      "score": 16.7,
+      "score": 13.3,
       "priority": "Media"
     }
   },
@@ -1171,7 +1215,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "29/12/2025",
     "created_raw": "2025-12-29T08:20:10.916-0500",
-    "status": "En Progreso",
+    "status": "En Pruebas UAT",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
