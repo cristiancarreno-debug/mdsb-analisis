@@ -1,5 +1,27 @@
 [
   {
+    "key": "GD941-2764",
+    "summary": "(OK) Portal cu - validación cliente estatal en particular",
+    "assignee": "Sin asignar",
+    "created": "09/12/2026",
+    "created_raw": "2026-12-09T08:59:12.066-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1856 - Mejoras - Nueva Plataforma de cumplimiento",
+    "rice": {
+      "risk": "canal digital",
+      "reach": 40,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 1.5,
+      "score": 13.3,
+      "priority": "Media"
+    }
+  },
+  {
     "key": "GD941-2762",
     "summary": "CLONE - (ok) portal cum y simon cu - Agregar antimalware en los documentos adjuntos",
     "assignee": "Sin asignar",
@@ -176,28 +198,6 @@
     }
   },
   {
-    "key": "GD941-2729",
-    "summary": "Portal Cum - Modificaciones MOSTRAR SOLO LAS RC ATADAS A CUMPLIMIENTO COLOCANDO",
-    "assignee": "Sheila Paola Uhia Kanmerer",
-    "created": "30/11/2026",
-    "created_raw": "2026-11-30T14:35:25.446-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1856 - Mejoras - Nueva Plataforma de cumplimiento",
-    "rice": {
-      "risk": "endosos",
-      "reach": 40,
-      "impact": 2,
-      "confidence": 0.9,
-      "effort": 1.75,
-      "score": 41.1,
-      "priority": "Crítica"
-    }
-  },
-  {
     "key": "GD941-2727",
     "summary": "(construcciòn)  Enrutamiento y Aprobación de Solicitudes mediante Reglas de Riesgo (OpenL) en Plataforma de Cumplimiento",
     "assignee": "Sin asignar",
@@ -353,7 +353,7 @@
   },
   {
     "key": "GD941-2700",
-    "summary": "(ok) Portal cum - asjuste validación valor asegurado en inclusión de cobertura CU y cotiación y emisión cu y RC",
+    "summary": "(ok) Portal cum - ajuste validación valor asegurado en inclusión de cobertura CU y cotización y emisión cu y RC",
     "assignee": "Sin asignar",
     "created": "26/11/2026",
     "created_raw": "2026-11-26T15:39:24.702-0500",
@@ -511,7 +511,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "13/11/2026",
     "created_raw": "2026-11-13T20:53:09.537-0500",
-    "status": "En Progreso",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -521,9 +521,9 @@
       "risk": "parametrización",
       "reach": 30,
       "impact": 1,
-      "confidence": 1.0,
-      "effort": 1.5,
-      "score": 20.0,
+      "confidence": 0.9,
+      "effort": 1.0499999999999998,
+      "score": 25.7,
       "priority": "Alta"
     }
   },
@@ -1009,6 +1009,28 @@
       "effort": 1.0499999999999998,
       "score": 25.7,
       "priority": "Alta"
+    }
+  },
+  {
+    "key": "GD941-2290",
+    "summary": "(construccion) visualización y descarga de documentos de polizas",
+    "assignee": "Sin asignar",
+    "created": "04/03/2026",
+    "created_raw": "2026-03-04T18:54:05.071-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1856 - Mejoras - Nueva Plataforma de cumplimiento",
+    "rice": {
+      "risk": "gestión documental",
+      "reach": 35,
+      "impact": 1,
+      "confidence": 0.8,
+      "effort": 1.5,
+      "score": 18.7,
+      "priority": "Media"
     }
   },
   {
