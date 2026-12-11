@@ -1,5 +1,49 @@
 [
   {
+    "key": "GD941-2768",
+    "summary": "[INFRA] CNTI-3019 — Block Public Access de cuenta y cifrado KMS del bucket de contratos por Terraform",
+    "assignee": "Sheila Paola Uhia Kanmerer",
+    "created": "10/12/2026",
+    "created_raw": "2026-12-10T16:33:31.002-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "contratos",
+      "reach": 35,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 2.5,
+      "score": 22.4,
+      "priority": "Alta"
+    }
+  },
+  {
+    "key": "GD941-2767",
+    "summary": "Acceso a usuarios a Plataforma de cumplimiento",
+    "assignee": "Sheila Paola Uhia Kanmerer",
+    "created": "10/12/2026",
+    "created_raw": "2026-12-10T11:53:37.365-0500",
+    "status": "Backlog",
+    "issuetype": "Service Request N2",
+    "tipo": "Service Request N2",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "sin clasificar",
+      "reach": 20,
+      "impact": 0.5,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 2.5,
+      "priority": "Baja"
+    }
+  },
+  {
     "key": "GD941-2764",
     "summary": "(OK) Portal cu - validación cliente estatal en particular",
     "assignee": "Sin asignar",
@@ -288,10 +332,10 @@
   {
     "key": "GD941-2713",
     "summary": "(ok) Portal cu - facility personas naturales",
-    "assignee": "Sheila Paola Uhia Kanmerer",
+    "assignee": "Omar Fernando Otavo García",
     "created": "27/11/2026",
     "created_raw": "2026-11-27T14:10:19.767-0500",
-    "status": "En Progreso",
+    "status": "En Pruebas QC",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -301,9 +345,9 @@
       "risk": "canal digital",
       "reach": 40,
       "impact": 1,
-      "confidence": 0.7,
+      "confidence": 0.5,
       "effort": 1.5,
-      "score": 18.7,
+      "score": 13.3,
       "priority": "Media"
     }
   },
@@ -371,28 +415,6 @@
       "effort": 2,
       "score": 48.0,
       "priority": "Crítica"
-    }
-  },
-  {
-    "key": "GD941-2699",
-    "summary": "(ok) Portal cum - Coberturas de cumplimiento no aparecen ",
-    "assignee": "Santiago Hurtado Solis",
-    "created": "26/11/2026",
-    "created_raw": "2026-11-26T15:26:43.123-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Error Productivo",
-    "tipo": "Incidente",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
-    "rice": {
-      "risk": "canal digital",
-      "reach": 40,
-      "impact": 1,
-      "confidence": 0.6,
-      "effort": 1.0499999999999998,
-      "score": 22.9,
-      "priority": "Alta"
     }
   },
   {
@@ -660,28 +682,6 @@
     }
   },
   {
-    "key": "GD941-2299",
-    "summary": "Archivo caso Gallagher ",
-    "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
-    "created": "19/10/2026",
-    "created_raw": "2026-10-19T11:33:40.606-0500",
-    "status": "Backlog",
-    "issuetype": "Service Request N2",
-    "tipo": "Service Request N2",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1209 - Disponibilidad y estabilidad SIMON cumplimiento 2026",
-    "rice": {
-      "risk": "sin clasificar",
-      "reach": 20,
-      "impact": 0.5,
-      "confidence": 0.5,
-      "effort": 2,
-      "score": 2.5,
-      "priority": "Baja"
-    }
-  },
-  {
     "key": "GD941-2334",
     "summary": "CNTI-3015, CNTI-3016, CNTI-3017 Y CNTI-3018 Hallazgos de seguridad (Frontend) - https://github.com/segurosbolivar/cumplimientodigital-frontend",
     "assignee": "Santiago Hurtado Solis",
@@ -748,28 +748,6 @@
     }
   },
   {
-    "key": "GD941-2056",
-    "summary": "Desempate de endosos entre póliza principal y pólizas hijas (Cumplimiento)",
-    "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
-    "created": "01/09/2026",
-    "created_raw": "2026-09-01T13:37:27.040-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1209 - Disponibilidad y estabilidad SIMON cumplimiento 2026",
-    "rice": {
-      "risk": "endosos",
-      "reach": 40,
-      "impact": 2,
-      "confidence": 0.9,
-      "effort": 1.75,
-      "score": 41.1,
-      "priority": "Crítica"
-    }
-  },
-  {
     "key": "GD941-1935",
     "summary": "(Construccion) Portal Cum -  Ajuste de deducibles y valores asegurados en RC 214 estatal",
     "assignee": "Sin asignar",
@@ -832,28 +810,6 @@
       "confidence": 0.8,
       "effort": 2.5,
       "score": 25.6,
-      "priority": "Alta"
-    }
-  },
-  {
-    "key": "GD941-1678",
-    "summary": "Control técnico de rechazado para producto 214",
-    "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
-    "created": "04/06/2026",
-    "created_raw": "2026-06-04T09:33:21.759-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1209 - Disponibilidad y estabilidad SIMON cumplimiento 2026",
-    "rice": {
-      "risk": "controles",
-      "reach": 25,
-      "impact": 1,
-      "confidence": 0.9,
-      "effort": 1.0499999999999998,
-      "score": 21.4,
       "priority": "Alta"
     }
   },
