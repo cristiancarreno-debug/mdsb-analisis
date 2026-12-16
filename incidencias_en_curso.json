@@ -5,7 +5,7 @@
     "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
     "created": "14/12/2026",
     "created_raw": "2026-12-14T07:24:41.362-0500",
-    "status": "Por Hacer",
+    "status": "En Progreso",
     "issuetype": "Prueba",
     "tipo": "Prueba",
     "project": "GD941",
@@ -15,9 +15,9 @@
       "risk": "canal digital",
       "reach": 40,
       "impact": 1,
-      "confidence": 0.5,
+      "confidence": 0.7,
       "effort": 1.5,
-      "score": 13.3,
+      "score": 18.7,
       "priority": "Media"
     }
   },
@@ -27,7 +27,7 @@
     "assignee": "Sheila Paola Uhia Kanmerer",
     "created": "11/12/2026",
     "created_raw": "2026-12-11T15:00:39.090-0500",
-    "status": "Backlog",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -37,10 +37,10 @@
       "risk": "mejora funcional",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.5,
-      "effort": 2,
-      "score": 6.2,
-      "priority": "Baja"
+      "confidence": 0.6,
+      "effort": 1.4,
+      "score": 10.7,
+      "priority": "Media"
     }
   },
   {
@@ -49,7 +49,7 @@
     "assignee": "caiglesias",
     "created": "11/12/2026",
     "created_raw": "2026-12-11T11:16:30.072-0500",
-    "status": "En Progreso",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -59,10 +59,10 @@
       "risk": "mejora funcional",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.7,
-      "effort": 2,
-      "score": 8.8,
-      "priority": "Baja"
+      "confidence": 0.6,
+      "effort": 1.4,
+      "score": 10.7,
+      "priority": "Media"
     }
   },
   {
@@ -71,7 +71,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "10/12/2026",
     "created_raw": "2026-12-10T16:33:31.002-0500",
-    "status": "Backlog",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -81,10 +81,10 @@
       "risk": "mejora funcional",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.5,
-      "effort": 2,
-      "score": 6.2,
-      "priority": "Baja"
+      "confidence": 0.6,
+      "effort": 1.4,
+      "score": 10.7,
+      "priority": "Media"
     }
   },
   {
@@ -357,7 +357,7 @@
     "assignee": "Sheila Paola Uhia Kanmerer",
     "created": "30/11/2026",
     "created_raw": "2026-11-30T09:37:03.999-0500",
-    "status": "En Progreso",
+    "status": "Pendiente PAP",
     "issuetype": "Error Productivo",
     "tipo": "Incidente",
     "project": "GD941",
@@ -367,9 +367,9 @@
       "risk": "primas/tasas",
       "reach": 50,
       "impact": 2,
-      "confidence": 1.0,
-      "effort": 2,
-      "score": 50.0,
+      "confidence": 0.9,
+      "effort": 1.4,
+      "score": 64.3,
       "priority": "Crítica"
     }
   },
@@ -533,7 +533,7 @@
     "assignee": "caiglesias",
     "created": "25/11/2026",
     "created_raw": "2026-11-25T16:02:22.764-0500",
-    "status": "En Progreso",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -543,9 +543,9 @@
       "risk": "notificaciones",
       "reach": 30,
       "impact": 0.5,
-      "confidence": 1.0,
-      "effort": 1,
-      "score": 15.0,
+      "confidence": 0.9,
+      "effort": 0.7,
+      "score": 19.3,
       "priority": "Media"
     }
   },
