@@ -1,5 +1,49 @@
 [
   {
+    "key": "GD941-2803",
+    "summary": "Acceso a usuarios a Plataforma de cumplimiento",
+    "assignee": "Sheila Paola Uhia Kanmerer",
+    "created": "17/12/2026",
+    "created_raw": "2026-12-17T14:35:31.475-0500",
+    "status": "Backlog",
+    "issuetype": "Service Request N2",
+    "tipo": "Service Request N2",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "sin clasificar",
+      "reach": 20,
+      "impact": 0.5,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 2.5,
+      "priority": "Baja"
+    }
+  },
+  {
+    "key": "GD941-2801",
+    "summary": "(ok) ajuste mensaje de clientes siniestrados en portal cumplimiento en Emisión y Conversión",
+    "assignee": "Sin asignar",
+    "created": "17/12/2026",
+    "created_raw": "2026-12-17T12:13:13.999-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "emisión",
+      "reach": 60,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 2,
+      "score": 48.0,
+      "priority": "Crítica"
+    }
+  },
+  {
     "key": "GD941-2795",
     "summary": "[CNTI-3020] Implementar validación de sesión en API Gateway para servicios del portal Cumplimiento Digital",
     "assignee": "Santiago Hurtado Solis",
@@ -24,7 +68,7 @@
   {
     "key": "GD941-2793",
     "summary": "Se genera error de cupo 0 luego de subir los Estados Financieros",
-    "assignee": "Juan Pablo Latorre Rodriguez",
+    "assignee": "Sheila Paola Uhia Kanmerer",
     "created": "16/12/2026",
     "created_raw": "2026-12-16T16:17:39.043-0500",
     "status": "Por Hacer",
@@ -398,7 +442,7 @@
   {
     "key": "GD941-2713",
     "summary": "(ok) Portal cu - facility personas naturales",
-    "assignee": "Juan Pablo Latorre Rodriguez",
+    "assignee": "Sheila Paola Uhia Kanmerer",
     "created": "27/11/2026",
     "created_raw": "2026-11-27T14:10:19.767-0500",
     "status": "Pendiente PAP",
@@ -442,10 +486,10 @@
   {
     "key": "GD941-2703",
     "summary": "(Ok) portal cu - palabras restringidas actualizacion de datos Cu y Rc ",
-    "assignee": "Juan Pablo Latorre Rodriguez",
+    "assignee": "caiglesias",
     "created": "26/11/2026",
     "created_raw": "2026-11-26T20:36:48.453-0500",
-    "status": "En Pruebas UAT",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -455,10 +499,10 @@
       "risk": "canal digital",
       "reach": 40,
       "impact": 1,
-      "confidence": 0.7,
-      "effort": 1.5,
-      "score": 18.7,
-      "priority": "Media"
+      "confidence": 0.6,
+      "effort": 1.0499999999999998,
+      "score": 22.9,
+      "priority": "Alta"
     }
   },
   {
@@ -662,10 +706,10 @@
   {
     "key": "GD941-2523",
     "summary": "(ok) Facility programa grandes beneficiarios",
-    "assignee": "Omar Fernando Otavo García",
+    "assignee": "Santiago Hurtado Solis",
     "created": "09/11/2026",
     "created_raw": "2026-11-09T18:28:02.064-0500",
-    "status": "En Pruebas QC",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -675,10 +719,10 @@
       "risk": "mejora funcional",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.5,
-      "effort": 2,
-      "score": 6.2,
-      "priority": "Baja"
+      "confidence": 0.6,
+      "effort": 1.4,
+      "score": 10.7,
+      "priority": "Media"
     }
   },
   {
