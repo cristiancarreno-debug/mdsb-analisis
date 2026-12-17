@@ -1,5 +1,49 @@
 [
   {
+    "key": "GD941-2795",
+    "summary": "[CNTI-3020] Implementar validación de sesión en API Gateway para servicios del portal Cumplimiento Digital",
+    "assignee": "Santiago Hurtado Solis",
+    "created": "16/12/2026",
+    "created_raw": "2026-12-16T19:28:58.636-0500",
+    "status": "Por Hacer",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "canal digital",
+      "reach": 40,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 1.5,
+      "score": 13.3,
+      "priority": "Media"
+    }
+  },
+  {
+    "key": "GD941-2793",
+    "summary": "Se genera error de cupo 0 luego de subir los Estados Financieros",
+    "assignee": "Juan Pablo Latorre Rodriguez",
+    "created": "16/12/2026",
+    "created_raw": "2026-12-16T16:17:39.043-0500",
+    "status": "Por Hacer",
+    "issuetype": "Defecto QC",
+    "tipo": "Defecto QC",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-2734 - Automatización QC Diciembre",
+    "rice": {
+      "risk": "error técnico",
+      "reach": 40,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 1.5,
+      "score": 13.3,
+      "priority": "Media"
+    }
+  },
+  {
     "key": "GD941-2787",
     "summary": "Limpiar Datos de Tomador y Asegurado cuando se elimina el contrato ",
     "assignee": "Omar Fernando Otavo García",
@@ -551,24 +595,24 @@
   },
   {
     "key": "GD941-2654",
-    "summary": "(ok) Validaciòn de clientes siniestrados en portal cumplimiento ",
+    "summary": "(ok) Validaciòn de clientes siniestrados en portal cumplimiento en Emisión y Conversión ",
     "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
     "created": "20/11/2026",
     "created_raw": "2026-11-20T11:47:08.407-0500",
-    "status": "En Pruebas QC",
+    "status": "En Progreso",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
     "equipo": "EO Cumplimiento",
     "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
     "rice": {
-      "risk": "canal digital",
-      "reach": 40,
-      "impact": 1,
-      "confidence": 0.5,
-      "effort": 1.5,
-      "score": 13.3,
-      "priority": "Media"
+      "risk": "emisión",
+      "reach": 60,
+      "impact": 2,
+      "confidence": 1.0,
+      "effort": 2,
+      "score": 60.0,
+      "priority": "Crítica"
     }
   },
   {
@@ -753,7 +797,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "10/09/2026",
     "created_raw": "2026-09-10T15:01:57.384-0500",
-    "status": "En Progreso",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -763,10 +807,10 @@
       "risk": "mejora funcional",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.7,
-      "effort": 2,
-      "score": 8.8,
-      "priority": "Baja"
+      "confidence": 0.6,
+      "effort": 1.4,
+      "score": 10.7,
+      "priority": "Media"
     }
   },
   {
