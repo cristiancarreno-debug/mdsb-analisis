@@ -5,7 +5,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "16/12/2026",
     "created_raw": "2026-12-16T19:28:58.636-0500",
-    "status": "Por Hacer",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -15,10 +15,10 @@
       "risk": "canal digital",
       "reach": 40,
       "impact": 1,
-      "confidence": 0.5,
-      "effort": 1.5,
-      "score": 13.3,
-      "priority": "Media"
+      "confidence": 0.6,
+      "effort": 1.0499999999999998,
+      "score": 22.9,
+      "priority": "Alta"
     }
   },
   {
@@ -84,28 +84,6 @@
       "confidence": 0.7,
       "effort": 1.5,
       "score": 18.7,
-      "priority": "Media"
-    }
-  },
-  {
-    "key": "GD941-2772",
-    "summary": "[Seguridad / Observabilidad] Rotación de API Key de Datadog en Producción - Cumplimiento Digital",
-    "assignee": "Sheila Paola Uhia Kanmerer",
-    "created": "11/12/2026",
-    "created_raw": "2026-12-11T15:00:39.090-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
-    "rice": {
-      "risk": "mejora funcional",
-      "reach": 25,
-      "impact": 1,
-      "confidence": 0.6,
-      "effort": 1.4,
-      "score": 10.7,
       "priority": "Media"
     }
   },
@@ -286,34 +264,12 @@
     }
   },
   {
-    "key": "GD941-2743",
-    "summary": "(OK) deja imprimir polizas en estado provisorio",
-    "assignee": "Sheila Paola Uhia Kanmerer",
-    "created": "01/12/2026",
-    "created_raw": "2026-12-01T15:56:28.993-0500",
-    "status": "En Progreso",
-    "issuetype": "Error Productivo",
-    "tipo": "Incidente",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "Sin épica",
-    "rice": {
-      "risk": "gestión pólizas",
-      "reach": 50,
-      "impact": 2,
-      "confidence": 1.0,
-      "effort": 2,
-      "score": 50.0,
-      "priority": "Crítica"
-    }
-  },
-  {
     "key": "GD941-2742",
     "summary": "(ok) Control tecnico reaseguro",
     "assignee": "Sheila Paola Uhia Kanmerer",
     "created": "01/12/2026",
     "created_raw": "2026-12-01T15:51:33.894-0500",
-    "status": "Backlog",
+    "status": "En Progreso",
     "issuetype": "Error Productivo",
     "tipo": "Incidente",
     "project": "GD941",
@@ -323,9 +279,9 @@
       "risk": "reaseguro",
       "reach": 30,
       "impact": 3,
-      "confidence": 0.8,
+      "confidence": 1.0,
       "effort": 3,
-      "score": 24.0,
+      "score": 30.0,
       "priority": "Alta"
     }
   },
