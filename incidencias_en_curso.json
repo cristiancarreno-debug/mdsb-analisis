@@ -464,10 +464,10 @@
   {
     "key": "GD941-2708",
     "summary": "Portal cum - información no queda guardada en retoma RC",
-    "assignee": "caiglesias",
+    "assignee": "Juan Pablo Latorre Rodriguez",
     "created": "27/11/2026",
     "created_raw": "2026-11-27T09:00:38.986-0500",
-    "status": "En Progreso",
+    "status": "En Pruebas UAT",
     "issuetype": "Error Productivo",
     "tipo": "Incidente",
     "project": "GD941",
