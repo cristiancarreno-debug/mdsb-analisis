@@ -66,28 +66,6 @@
     }
   },
   {
-    "key": "GD941-2795",
-    "summary": "[CNTI-3020] Implementar validación de sesión en API Gateway para servicios del portal Cumplimiento Digital",
-    "assignee": "Santiago Hurtado Solis",
-    "created": "16/12/2026",
-    "created_raw": "2026-12-16T19:28:58.636-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
-    "rice": {
-      "risk": "canal digital",
-      "reach": 40,
-      "impact": 1,
-      "confidence": 0.6,
-      "effort": 1.0499999999999998,
-      "score": 22.9,
-      "priority": "Alta"
-    }
-  },
-  {
     "key": "GD941-2793",
     "summary": "Se genera error de cupo 0 luego de subir los Estados Financieros",
     "assignee": "Sheila Paola Uhia Kanmerer",
@@ -132,28 +110,6 @@
     }
   },
   {
-    "key": "GD941-2777",
-    "summary": "Prueba Simon web -cumplimiento ambientes bajos ",
-    "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
-    "created": "14/12/2026",
-    "created_raw": "2026-12-14T07:24:41.362-0500",
-    "status": "En Progreso",
-    "issuetype": "Prueba",
-    "tipo": "Prueba",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1924 - Mejoras - Simon Cumplimiento ",
-    "rice": {
-      "risk": "canal digital",
-      "reach": 40,
-      "impact": 1,
-      "confidence": 0.7,
-      "effort": 1.5,
-      "score": 18.7,
-      "priority": "Media"
-    }
-  },
-  {
     "key": "GD941-2771",
     "summary": "Ajustes varios servicio de retoma",
     "assignee": "caiglesias",
@@ -165,28 +121,6 @@
     "project": "GD941",
     "equipo": "EO Cumplimiento",
     "epic": "GD941-1856 - Mejoras - Nueva Plataforma de cumplimiento",
-    "rice": {
-      "risk": "mejora funcional",
-      "reach": 25,
-      "impact": 1,
-      "confidence": 0.6,
-      "effort": 1.4,
-      "score": 10.7,
-      "priority": "Media"
-    }
-  },
-  {
-    "key": "GD941-2768",
-    "summary": "[INFRA] CNTI-3019 — Block Public Access de cuenta por Terraform",
-    "assignee": "Santiago Hurtado Solis",
-    "created": "10/12/2026",
-    "created_raw": "2026-12-10T16:33:31.002-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
     "rice": {
       "risk": "mejora funcional",
       "reach": 25,
@@ -684,7 +618,7 @@
   {
     "key": "GD941-2579",
     "summary": "Portal Cum - Extracción valor asegurado con cargue de doc",
-    "assignee": "caiglesias",
+    "assignee": "Omar Fernando Otavo García",
     "created": "12/11/2026",
     "created_raw": "2026-11-12T16:14:33.836-0500",
     "status": "En Pruebas QC",
@@ -811,28 +745,6 @@
       "effort": 2.25,
       "score": 8.9,
       "priority": "Baja"
-    }
-  },
-  {
-    "key": "GD941-2334",
-    "summary": "CNTI-3015, CNTI-3016, CNTI-3017 Y CNTI-3018 Hallazgos de seguridad (Frontend) - https://github.com/segurosbolivar/cumplimientodigital-frontend",
-    "assignee": "Santiago Hurtado Solis",
-    "created": "10/09/2026",
-    "created_raw": "2026-09-10T15:01:57.384-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
-    "rice": {
-      "risk": "mejora funcional",
-      "reach": 25,
-      "impact": 1,
-      "confidence": 0.6,
-      "effort": 1.4,
-      "score": 10.7,
-      "priority": "Media"
     }
   },
   {
