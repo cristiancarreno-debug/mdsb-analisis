@@ -5,7 +5,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "18/12/2026",
     "created_raw": "2026-12-18T14:52:15.162-0500",
-    "status": "En Progreso",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -15,9 +15,9 @@
       "risk": "migración/integración",
       "reach": 25,
       "impact": 1,
-      "confidence": 0.7,
-      "effort": 3,
-      "score": 5.8,
+      "confidence": 0.6,
+      "effort": 2.0999999999999996,
+      "score": 7.1,
       "priority": "Baja"
     }
   },
@@ -63,28 +63,6 @@
       "effort": 1.5,
       "score": 13.3,
       "priority": "Media"
-    }
-  },
-  {
-    "key": "GD941-2787",
-    "summary": "Limpiar Datos de Tomador y Asegurado cuando se elimina el contrato ",
-    "assignee": "Omar Fernando Otavo García",
-    "created": "16/12/2026",
-    "created_raw": "2026-12-16T09:39:09.337-0500",
-    "status": "En Pruebas QC",
-    "issuetype": "Defecto QC",
-    "tipo": "Defecto QC",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-2579 - Portal Cum - Extracción valor asegurado con cargue de doc",
-    "rice": {
-      "risk": "contratos",
-      "reach": 35,
-      "impact": 2,
-      "confidence": 0.8,
-      "effort": 2.5,
-      "score": 22.4,
-      "priority": "Alta"
     }
   },
   {
@@ -599,7 +577,7 @@
     "assignee": "Omar Fernando Otavo García",
     "created": "12/11/2026",
     "created_raw": "2026-11-12T16:14:33.836-0500",
-    "status": "En Pruebas QC",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -609,10 +587,10 @@
       "risk": "cobertura",
       "reach": 35,
       "impact": 2,
-      "confidence": 0.8,
-      "effort": 2,
-      "score": 28.0,
-      "priority": "Alta"
+      "confidence": 0.9,
+      "effort": 1.4,
+      "score": 45.0,
+      "priority": "Crítica"
     }
   },
   {
