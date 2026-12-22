@@ -1,5 +1,49 @@
 [
   {
+    "key": "GD941-2809",
+    "summary": "Revisar y remediar los hallazgos Arkan de métodos de API Gateway sin autorización en Dev, Prod y Stage (CNTI-4980, CNTI-4981, CNTI-4982)",
+    "assignee": "Santiago Hurtado Solis",
+    "created": "22/12/2026",
+    "created_raw": "2026-12-22T11:24:14.970-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "permisos/autorización",
+      "reach": 35,
+      "impact": 1,
+      "confidence": 0.8,
+      "effort": 1.5,
+      "score": 18.7,
+      "priority": "Media"
+    }
+  },
+  {
+    "key": "GD941-2808",
+    "summary": "portal cu - en el paso 3 muestra el año incorrecto",
+    "assignee": "Santiago Hurtado Solis",
+    "created": "22/12/2026",
+    "created_raw": "2026-12-22T10:49:06.940-0500",
+    "status": "Backlog",
+    "issuetype": "Error Productivo",
+    "tipo": "Incidente",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "canal digital",
+      "reach": 40,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 1.5,
+      "score": 13.3,
+      "priority": "Media"
+    }
+  },
+  {
     "key": "GD941-2804",
     "summary": "Migración de federación a APM",
     "assignee": "Santiago Hurtado Solis",
@@ -68,7 +112,7 @@
   {
     "key": "GD941-2771",
     "summary": "Ajustes varios servicio de retoma",
-    "assignee": "caiglesias",
+    "assignee": "Santiago Hurtado Solis",
     "created": "11/12/2026",
     "created_raw": "2026-12-11T11:16:30.072-0500",
     "status": "Pendiente PAP",
@@ -291,7 +335,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "30/11/2026",
     "created_raw": "2026-11-30T09:47:42.451-0500",
-    "status": "Backlog",
+    "status": "En Progreso",
     "issuetype": "Error Productivo",
     "tipo": "Incidente",
     "project": "GD941",
@@ -301,10 +345,10 @@
       "risk": "gestión documental",
       "reach": 35,
       "impact": 1,
-      "confidence": 0.8,
+      "confidence": 1.0,
       "effort": 1.5,
-      "score": 18.7,
-      "priority": "Media"
+      "score": 23.3,
+      "priority": "Alta"
     }
   },
   {
@@ -376,10 +420,10 @@
   {
     "key": "GD941-2708",
     "summary": "Portal cum - información no queda guardada en retoma RC",
-    "assignee": "caiglesias",
+    "assignee": "Santiago Hurtado Solis",
     "created": "27/11/2026",
     "created_raw": "2026-11-27T09:00:38.986-0500",
-    "status": "En Progreso",
+    "status": "Pendiente PAP",
     "issuetype": "Error Productivo",
     "tipo": "Incidente",
     "project": "GD941",
@@ -389,16 +433,16 @@
       "risk": "canal digital",
       "reach": 40,
       "impact": 1,
-      "confidence": 0.7,
-      "effort": 1.5,
-      "score": 18.7,
-      "priority": "Media"
+      "confidence": 0.6,
+      "effort": 1.0499999999999998,
+      "score": 22.9,
+      "priority": "Alta"
     }
   },
   {
     "key": "GD941-2703",
     "summary": "(Ok) portal cu - palabras restringidas actualizacion de datos Cu y Rc ",
-    "assignee": "caiglesias",
+    "assignee": "Santiago Hurtado Solis",
     "created": "26/11/2026",
     "created_raw": "2026-11-26T20:36:48.453-0500",
     "status": "Pendiente PAP",
@@ -464,7 +508,7 @@
   {
     "key": "GD941-2692",
     "summary": "SC - Reservas con mayor valor al asegurado",
-    "assignee": "Francy Corredor ",
+    "assignee": "Regner Leonardo Bernal Garnica",
     "created": "25/11/2026",
     "created_raw": "2026-11-25T16:52:48.122-0500",
     "status": "En Progreso",
@@ -486,7 +530,7 @@
   {
     "key": "GD941-2691",
     "summary": "Ajustes servicio de retoma - distribuidor de correos",
-    "assignee": "caiglesias",
+    "assignee": "Santiago Hurtado Solis",
     "created": "25/11/2026",
     "created_raw": "2026-11-25T16:02:22.764-0500",
     "status": "Pendiente PAP",
@@ -687,7 +731,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "27/10/2026",
     "created_raw": "2026-10-27T14:32:18.417-0500",
-    "status": "Bloqueado",
+    "status": "En Progreso",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -697,10 +741,10 @@
       "risk": "canal digital",
       "reach": 40,
       "impact": 1,
-      "confidence": 0.5,
-      "effort": 2.25,
-      "score": 8.9,
-      "priority": "Baja"
+      "confidence": 0.7,
+      "effort": 1.5,
+      "score": 18.7,
+      "priority": "Media"
     }
   },
   {
@@ -838,7 +882,7 @@
   {
     "key": "GD941-1609",
     "summary": "SC - Contabilización de producto",
-    "assignee": "Francy Corredor ",
+    "assignee": "Regner Leonardo Bernal Garnica",
     "created": "21/05/2026",
     "created_raw": "2026-05-21T14:14:38.015-0500",
     "status": "En Pruebas UAT",
