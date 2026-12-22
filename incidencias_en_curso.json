@@ -1,5 +1,27 @@
 [
   {
+    "key": "GD941-2810",
+    "summary": "Implementar mTLS con Cloudflare y confirmar el proxy de DNS en las APIs de Dev, Stage y Prod para cerrar los hallazgos de bypass del proxy (CNTI-4160, CNTI-4240, CNTI-4228)",
+    "assignee": "Santiago Hurtado Solis",
+    "created": "22/12/2026",
+    "created_raw": "2026-12-22T15:03:08.172-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "mejora funcional",
+      "reach": 25,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 6.2,
+      "priority": "Baja"
+    }
+  },
+  {
     "key": "GD941-2809",
     "summary": "Revisar y remediar los hallazgos Arkan de métodos de API Gateway sin autorización en Dev, Prod y Stage (CNTI-4980, CNTI-4981, CNTI-4982)",
     "assignee": "Santiago Hurtado Solis",
