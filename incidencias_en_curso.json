@@ -1,5 +1,27 @@
 [
   {
+    "key": "GD941-2812",
+    "summary": "INC-SOFTWARE-SIMON-Cumplimiento",
+    "assignee": "Sin asignar",
+    "created": "28/12/2026",
+    "created_raw": "2026-12-28T12:14:09.685-0500",
+    "status": "Backlog",
+    "issuetype": "Error Productivo",
+    "tipo": "Incidente",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "Sin épica",
+    "rice": {
+      "risk": "incidente genérico",
+      "reach": 30,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 1.5,
+      "score": 10.0,
+      "priority": "Media"
+    }
+  },
+  {
     "key": "GD941-2810",
     "summary": "Implementar mTLS con Cloudflare y confirmar el proxy de DNS en las APIs de Dev, Stage y Prod para cerrar los hallazgos de bypass del proxy (CNTI-4160, CNTI-4240, CNTI-4228)",
     "assignee": "Santiago Hurtado Solis",
@@ -880,28 +902,6 @@
     }
   },
   {
-    "key": "GD941-1617",
-    "summary": "SC- Parametrización de siniestros",
-    "assignee": "Regner Leonardo Bernal Garnica",
-    "created": "21/05/2026",
-    "created_raw": "2026-05-21T14:28:27.785-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1479 - SC - Creación de producto en sistemas Core",
-    "rice": {
-      "risk": "parametrización",
-      "reach": 30,
-      "impact": 1,
-      "confidence": 0.9,
-      "effort": 1.0499999999999998,
-      "score": 25.7,
-      "priority": "Alta"
-    }
-  },
-  {
     "key": "GD941-1609",
     "summary": "SC - Contabilización de producto",
     "assignee": "Regner Leonardo Bernal Garnica",
@@ -921,116 +921,6 @@
       "effort": 2,
       "score": 8.8,
       "priority": "Baja"
-    }
-  },
-  {
-    "key": "GD941-1589",
-    "summary": "SC - Parametrización de datos variables",
-    "assignee": "Francy Corredor ",
-    "created": "16/05/2026",
-    "created_raw": "2026-05-16T18:38:59.073-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1479 - SC - Creación de producto en sistemas Core",
-    "rice": {
-      "risk": "parametrización",
-      "reach": 30,
-      "impact": 1,
-      "confidence": 0.9,
-      "effort": 1.0499999999999998,
-      "score": 25.7,
-      "priority": "Alta"
-    }
-  },
-  {
-    "key": "GD941-1496",
-    "summary": "SC- Reglas de Modificación y Cese de Cobertura sin Devolución",
-    "assignee": "Francy Corredor ",
-    "created": "30/04/2026",
-    "created_raw": "2026-04-30T16:51:17.664-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1479 - SC - Creación de producto en sistemas Core",
-    "rice": {
-      "risk": "devolución prima",
-      "reach": 35,
-      "impact": 2,
-      "confidence": 0.9,
-      "effort": 1.4,
-      "score": 45.0,
-      "priority": "Crítica"
-    }
-  },
-  {
-    "key": "GD941-1492",
-    "summary": "SC - Reglas para valor de crèdito y Validación de Terceros",
-    "assignee": "Francy Corredor ",
-    "created": "30/04/2026",
-    "created_raw": "2026-04-30T16:21:24.062-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1479 - SC - Creación de producto en sistemas Core",
-    "rice": {
-      "risk": "validaciones/reglas",
-      "reach": 35,
-      "impact": 1,
-      "confidence": 0.9,
-      "effort": 1.4,
-      "score": 22.5,
-      "priority": "Alta"
-    }
-  },
-  {
-    "key": "GD941-1488",
-    "summary": "SC - Cálculo de Prima, IVA y Deducibles",
-    "assignee": "Francy Corredor ",
-    "created": "30/04/2026",
-    "created_raw": "2026-04-30T16:01:28.971-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1479 - SC - Creación de producto en sistemas Core",
-    "rice": {
-      "risk": "primas/tasas",
-      "reach": 50,
-      "impact": 2,
-      "confidence": 0.9,
-      "effort": 1.4,
-      "score": 64.3,
-      "priority": "Crítica"
-    }
-  },
-  {
-    "key": "GD941-1480",
-    "summary": "SC - Parametrización Estructural del Ramo 085 (Seguro de Crédito)",
-    "assignee": "Francy Corredor ",
-    "created": "30/04/2026",
-    "created_raw": "2026-04-30T15:59:32.201-0500",
-    "status": "Pendiente PAP",
-    "issuetype": "Historia",
-    "tipo": "Mejora",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1479 - SC - Creación de producto en sistemas Core",
-    "rice": {
-      "risk": "parametrización",
-      "reach": 30,
-      "impact": 1,
-      "confidence": 0.9,
-      "effort": 1.0499999999999998,
-      "score": 25.7,
-      "priority": "Alta"
     }
   },
   {
