@@ -1,10 +1,10 @@
 [
   {
-    "key": "GD941-2812",
-    "summary": "INC-SOFTWARE-SIMON-Cumplimiento",
+    "key": "GD941-2815",
+    "summary": "INC-SOFTWARE-SIMON - Cumplimiento",
     "assignee": "Sin asignar",
-    "created": "28/12/2026",
-    "created_raw": "2026-12-28T12:14:09.685-0500",
+    "created": "29/12/2026",
+    "created_raw": "2026-12-29T12:55:52.516-0500",
     "status": "Backlog",
     "issuetype": "Error Productivo",
     "tipo": "Incidente",
@@ -18,6 +18,72 @@
       "confidence": 0.5,
       "effort": 1.5,
       "score": 10.0,
+      "priority": "Media"
+    }
+  },
+  {
+    "key": "GD941-2814",
+    "summary": "(ok) Validaciòn de clientes siniestrados en portal cumplimiento Conversión",
+    "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
+    "created": "29/12/2026",
+    "created_raw": "2026-12-29T09:19:49.368-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "canal digital",
+      "reach": 40,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 1.5,
+      "score": 13.3,
+      "priority": "Media"
+    }
+  },
+  {
+    "key": "GD941-2813",
+    "summary": "Acceso a usuarios a Plataforma de cumplimiento",
+    "assignee": "Sheila Paola Uhia Kanmerer",
+    "created": "29/12/2026",
+    "created_raw": "2026-12-29T07:48:42.670-0500",
+    "status": "Backlog",
+    "issuetype": "Service Request N2",
+    "tipo": "Service Request N2",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
+    "rice": {
+      "risk": "sin clasificar",
+      "reach": 20,
+      "impact": 0.5,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 2.5,
+      "priority": "Baja"
+    }
+  },
+  {
+    "key": "GD941-2812",
+    "summary": "INC-SOFTWARE-SIMON-Cumplimiento",
+    "assignee": "Sheila Paola Uhia Kanmerer",
+    "created": "28/12/2026",
+    "created_raw": "2026-12-28T12:14:09.685-0500",
+    "status": "En Progreso",
+    "issuetype": "Error Productivo",
+    "tipo": "Incidente",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "Sin épica",
+    "rice": {
+      "risk": "incidente genérico",
+      "reach": 30,
+      "impact": 1,
+      "confidence": 0.7,
+      "effort": 1.5,
+      "score": 14.0,
       "priority": "Media"
     }
   },
@@ -595,11 +661,11 @@
   },
   {
     "key": "GD941-2654",
-    "summary": "(ok) Validaciòn de clientes siniestrados en portal cumplimiento en Emisión y Conversión ",
+    "summary": "(ok) Validaciòn de clientes siniestrados en portal cumplimiento en Emisión",
     "assignee": "MARIA CRISTINA GONZALEZ ARDILA [X]",
     "created": "20/11/2026",
     "created_raw": "2026-11-20T11:47:08.407-0500",
-    "status": "En Pruebas UAT",
+    "status": "Pendiente PAP",
     "issuetype": "Historia",
     "tipo": "Mejora",
     "project": "GD941",
@@ -609,9 +675,9 @@
       "risk": "emisión",
       "reach": 60,
       "impact": 2,
-      "confidence": 1.0,
-      "effort": 2,
-      "score": 60.0,
+      "confidence": 0.9,
+      "effort": 1.4,
+      "score": 77.1,
       "priority": "Crítica"
     }
   },
@@ -662,7 +728,7 @@
   {
     "key": "GD941-2579",
     "summary": "Portal Cum - Extracción valor asegurado con cargue de doc",
-    "assignee": "Omar Fernando Otavo García",
+    "assignee": "Santiago Hurtado Solis",
     "created": "12/11/2026",
     "created_raw": "2026-11-12T16:14:33.836-0500",
     "status": "Pendiente PAP",
