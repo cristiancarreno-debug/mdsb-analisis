@@ -1,8 +1,140 @@
 [
   {
+    "key": "GD941-2822",
+    "summary": "[Exposición pública][AWS][MEDIUM] APIGW_PROXY_BYPASS - cumplimiento-dev-api (Seguros-Bolivar-cumplimientodigital-DEV)",
+    "assignee": "Juan Pablo Latorre Rodriguez",
+    "created": "30/12/2026",
+    "created_raw": "2026-12-30T11:17:12.501-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-2616 - Seguridad",
+    "rice": {
+      "risk": "mejora funcional",
+      "reach": 25,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 6.2,
+      "priority": "Baja"
+    }
+  },
+  {
+    "key": "GD941-2821",
+    "summary": "[Exposición pública][AWS][MEDIUM] APIGW_PROXY_BYPASS - cumplimiento-prod-api (Seguros-Bolivar-cumplimientodigital-PROD)",
+    "assignee": "Juan Pablo Latorre Rodriguez",
+    "created": "30/12/2026",
+    "created_raw": "2026-12-30T11:16:46.898-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-2616 - Seguridad",
+    "rice": {
+      "risk": "mejora funcional",
+      "reach": 25,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 6.2,
+      "priority": "Baja"
+    }
+  },
+  {
+    "key": "GD941-2820",
+    "summary": "[Exposición pública][AWS][MEDIUM] APIGW_PROXY_BYPASS - cumplimiento-stage-api (Seguros-Bolivar-cumplimientodigital-STG)",
+    "assignee": "Juan Pablo Latorre Rodriguez",
+    "created": "30/12/2026",
+    "created_raw": "2026-12-30T11:16:44.020-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-2616 - Seguridad",
+    "rice": {
+      "risk": "mejora funcional",
+      "reach": 25,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 6.2,
+      "priority": "Baja"
+    }
+  },
+  {
+    "key": "GD941-2819",
+    "summary": "[Exposición pública][AWS][LOW] APIGW_REST_METHODS_NO_AUTH - cumplimiento-dev-api (Seguros-Bolivar-cumplimientodigital-DEV)",
+    "assignee": "Juan Pablo Latorre Rodriguez",
+    "created": "30/12/2026",
+    "created_raw": "2026-12-30T11:13:35.692-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-2616 - Seguridad",
+    "rice": {
+      "risk": "mejora funcional",
+      "reach": 25,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 6.2,
+      "priority": "Baja"
+    }
+  },
+  {
+    "key": "GD941-2818",
+    "summary": "[Exposición pública][AWS][LOW] APIGW_REST_METHODS_NO_AUTH - cumplimiento-prod-api (Seguros-Bolivar-cumplimientodigital-PROD)",
+    "assignee": "Juan Pablo Latorre Rodriguez",
+    "created": "30/12/2026",
+    "created_raw": "2026-12-30T11:13:32.681-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-2616 - Seguridad",
+    "rice": {
+      "risk": "mejora funcional",
+      "reach": 25,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 6.2,
+      "priority": "Baja"
+    }
+  },
+  {
+    "key": "GD941-2817",
+    "summary": "[Exposición pública][AWS][LOW] APIGW_REST_METHODS_NO_AUTH - cumplimiento-stage-api (Seguros-Bolivar-cumplimientodigital-STG)",
+    "assignee": "Juan Pablo Latorre Rodriguez",
+    "created": "30/12/2026",
+    "created_raw": "2026-12-30T11:13:29.615-0500",
+    "status": "Backlog",
+    "issuetype": "Historia",
+    "tipo": "Mejora",
+    "project": "GD941",
+    "equipo": "EO Cumplimiento",
+    "epic": "GD941-2616 - Seguridad",
+    "rice": {
+      "risk": "mejora funcional",
+      "reach": 25,
+      "impact": 1,
+      "confidence": 0.5,
+      "effort": 2,
+      "score": 6.2,
+      "priority": "Baja"
+    }
+  },
+  {
     "key": "GD941-2815",
     "summary": "INC-SOFTWARE-SIMON - Cumplimiento",
-    "assignee": "Sin asignar",
+    "assignee": "Santiago Hurtado Solis",
     "created": "29/12/2026",
     "created_raw": "2026-12-29T12:55:52.516-0500",
     "status": "Backlog",
@@ -44,28 +176,6 @@
     }
   },
   {
-    "key": "GD941-2813",
-    "summary": "Acceso a usuarios a Plataforma de cumplimiento",
-    "assignee": "Sheila Paola Uhia Kanmerer",
-    "created": "29/12/2026",
-    "created_raw": "2026-12-29T07:48:42.670-0500",
-    "status": "Backlog",
-    "issuetype": "Service Request N2",
-    "tipo": "Service Request N2",
-    "project": "GD941",
-    "equipo": "EO Cumplimiento",
-    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
-    "rice": {
-      "risk": "sin clasificar",
-      "reach": 20,
-      "impact": 0.5,
-      "confidence": 0.5,
-      "effort": 2,
-      "score": 2.5,
-      "priority": "Baja"
-    }
-  },
-  {
     "key": "GD941-2812",
     "summary": "INC-SOFTWARE-SIMON-Cumplimiento",
     "assignee": "Sheila Paola Uhia Kanmerer",
@@ -76,7 +186,7 @@
     "tipo": "Incidente",
     "project": "GD941",
     "equipo": "EO Cumplimiento",
-    "epic": "Sin épica",
+    "epic": "GD941-1929 - Disponibilidad y estabilidad PORTAL cumplimiento 2026",
     "rice": {
       "risk": "incidente genérico",
       "reach": 30,
