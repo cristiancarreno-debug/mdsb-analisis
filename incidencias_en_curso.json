@@ -313,7 +313,7 @@
     "assignee": "Santiago Hurtado Solis",
     "created": "16/12/2026",
     "created_raw": "2026-12-16T16:17:39.043-0500",
-    "status": "Por Hacer",
+    "status": "En Progreso",
     "issuetype": "Defecto QC",
     "tipo": "Defecto QC",
     "project": "GD941",
@@ -323,9 +323,9 @@
       "risk": "error técnico",
       "reach": 40,
       "impact": 1,
-      "confidence": 0.5,
+      "confidence": 0.7,
       "effort": 1.5,
-      "score": 13.3,
+      "score": 18.7,
       "priority": "Media"
     }
   },
