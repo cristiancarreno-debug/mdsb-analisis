@@ -181,7 +181,7 @@
     "assignee": "Sheila Paola Uhia Kanmerer",
     "created": "28/12/2026",
     "created_raw": "2026-12-28T12:14:09.685-0500",
-    "status": "En Progreso",
+    "status": "Pendiente PAP",
     "issuetype": "Error Productivo",
     "tipo": "Incidente",
     "project": "GD941",
@@ -191,9 +191,9 @@
       "risk": "incidente genérico",
       "reach": 30,
       "impact": 1,
-      "confidence": 0.7,
-      "effort": 1.5,
-      "score": 14.0,
+      "confidence": 0.6,
+      "effort": 1.0499999999999998,
+      "score": 17.1,
       "priority": "Media"
     }
   },
@@ -486,10 +486,10 @@
   {
     "key": "GD941-2742",
     "summary": "(ok) Control tecnico reaseguro",
-    "assignee": "Sheila Paola Uhia Kanmerer",
+    "assignee": "Santiago Hurtado Solis",
     "created": "01/12/2026",
     "created_raw": "2026-12-01T15:51:33.894-0500",
-    "status": "En Progreso",
+    "status": "Por Hacer",
     "issuetype": "Error Productivo",
     "tipo": "Incidente",
     "project": "GD941",
@@ -499,9 +499,9 @@
       "risk": "reaseguro",
       "reach": 30,
       "impact": 3,
-      "confidence": 1.0,
+      "confidence": 0.8,
       "effort": 3,
-      "score": 30.0,
+      "score": 24.0,
       "priority": "Alta"
     }
   },
